@@ -1,0 +1,23 @@
+[build]
+  publish = "."
+  command = "echo 'Static site - no build needed'"
+
+[context.production]
+  environment = { API_BASE_URL = "https://location-tracker-api.herokuapp.com/api" }
+
+[context.deploy-preview]
+  environment = { API_BASE_URL = "http://localhost:5000/api" }
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"

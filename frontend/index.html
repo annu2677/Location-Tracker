@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Safety Location Tracker</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Family Safety Location Tracker</h1>
+        <p class="subtitle">Track your own location for safety. Share with family via link (with consent).</p>
+        
+        <div class="button-group">
+            <button id="getLocationBtn" class="btn-primary">Get My Location</button>
+            <button id="shareLocationBtn" class="btn-secondary">Share Location Link</button>
+        </div>
+        
+        <div id="map"></div>
+        <div id="info"></div>
+    </div>
+    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
